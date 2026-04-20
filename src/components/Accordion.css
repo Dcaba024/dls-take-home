@@ -1,0 +1,70 @@
+.accordion {
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(15, 23, 42, 0.8);
+}
+
+.accordion-item {
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.accordion-item:last-child {
+  border-bottom: none;
+}
+
+.accordion-header {
+  margin: 0;
+}
+
+.accordion-trigger {
+  width: 100%;
+  padding: 18px 20px;
+  background: transparent;
+  border: none;
+  color: var(--text-h);
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.accordion-trigger:hover {
+  background: rgba(30, 41, 59, 0.72);
+  color: #ffffff;
+}
+
+.accordion-trigger:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.accordion-trigger:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.accordion-trigger::after {
+  content: '▼';
+  font-size: 0.75rem;
+  color: var(--accent);
+  transition: transform 0.2s ease;
+}
+
+.accordion-trigger[aria-expanded='true']::after {
+  transform: rotate(180deg);
+}
+
+.accordion-panel {
+  padding: 0 20px 20px;
+  background: rgba(2, 6, 23, 0.88);
+  border-top: 1px solid rgba(148, 163, 184, 0.1);
+  color: var(--text);
+}
